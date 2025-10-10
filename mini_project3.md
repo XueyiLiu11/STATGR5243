@@ -1,4 +1,4 @@
-# 🐸 Frog Tail Regeneration: Single-Cell Transcriptomic Analysis Using Scanpy and scVI
+#  Frog Tail Regeneration: Single-Cell Transcriptomic Analysis Using Scanpy and scVI
 
 **Author:** Xueyi Liu  
 **Course:** STAT GR5243 — Statistical Machine Learning for Data Science  
@@ -7,7 +7,7 @@
 
 ---
 
-## 📘 Project Overview
+## Project Overview
 This repository contains all code, figures, and documentation for the project  
 **“Frog Tail Regeneration: Single-Cell Transcriptomic Analysis Using Scanpy and scVI.”**
 
@@ -23,7 +23,7 @@ Using the **Scanpy** and **scVI** frameworks, this project implements a complete
 
 ---
 
-## 🧠 Analysis Pipeline
+## Analysis Pipeline
 
 ### 1. Data Preprocessing
 - Filtered low-quality cells and high mitochondrial-content cells  
@@ -46,7 +46,7 @@ Using the **Scanpy** and **scVI** frameworks, this project implements a complete
 
 ---
 
-## 📊 Figures
+## Figures
 All figures referenced in the report are included in the `/figures` folder:
 
 | Figure | Description |
@@ -60,16 +60,16 @@ All figures referenced in the report are included in the `/figures` folder:
 
 ---
 
-## ⚙️ Reproducibility
+##  Reproducibility
 
-### 🔗 Run in Google Colab
+###  Run in Google Colab
 You can run the entire workflow online without local setup:
 
 1. Open the notebook in Colab:  
-   👉 [mini_project3.ipynb](./mini_project3.ipynb)
+   [mini_project3.ipynb](./mini_project3.ipynb)
 2. Click “**Runtime → Run all**” to reproduce all figures and metrics.
 
-### 💻 Local Setup
+### Local Setup
 To reproduce locally:
 ```bash
 git clone https://github.com/XueyiLiu11/STATGR5243.git
