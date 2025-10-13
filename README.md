@@ -65,7 +65,7 @@ All figures referenced in the report are included in the `/figures` folder:
 ##  Reproducibility
 
 ###  Run in Google Colab
-You can run the entire workflow online without local setup:
+run the entire workflow online without local setup:
 
 1. Open the notebook in Colab:  
    [mini_project3.ipynb](./mini_project3.ipynb)
